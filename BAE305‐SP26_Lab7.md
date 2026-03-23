@@ -299,6 +299,9 @@ Once our buttons were created, we added in serial conncetion and a clock compone
 
 The last step in this lab was creating a wireless remote to control our robot. For this, we added the HC-05 module to our circuit following Figure 2. in our lab document. Once this was wired, it allowed us to have bluetooth connection to our robot, creating opportunity for more range of motion. 
 
+For the bluetooth connection to work correctly, we needed to add in a few lines of code, which was given to us shown in Figures 3 and 4 of our lab document, but copied from the "Lab- Template repository" from our instructor's GitHub account. Once the code was implemented and our original code was modified to fit it, we updated the app we just tested to work with a bluetooth connection by adding a BluetoothClient object and the ListPicker object to the block code. The BluetoothClient object allows the user to pair their device with the transmitter. 
+
+Finally, we tested our code and showed it to our instructor. 
 
 
 # Results
@@ -306,6 +309,9 @@ The last step in this lab was creating a wireless remote to control our robot. F
 
 # Discussion
 Discussion Question 1: what is the minimum speed that will move the complete car?
-# Conclusion
 
+# Conclusion
+This lab showed us how to integrate code and a working circuit to make a functioning product. We were introduce to block code and app development. It is important to learn about user interfaces and what buttons a user might need when developing an app. 
+
+In the beginning of the lab, things worked smoothly when connecting our robot to the phone with the Arduino cable. When we attempted to connect the robot to the phone with the bluetooth connector, we ran into issues. It was believed the issues stemmed from our original code not matching the variables used in the instructors code we included. This created a lot of bugs and made it hard for our lab to be fully carried out in the end. In the future when this lab is recreated, it would be important to pay attention to the variables and the initilized names in each groups code to match it to the code the instructor provides. 
 
