@@ -8,7 +8,7 @@ By: Gretchen Wahoff and Jasmyne Huynh
 Date: 3/23/26
 
 
-#Introduction
+# Introduction
 
 The goal of this lab is to learn how to use programing to create an interactive app that controls an already constructed circuit. For this lab our circuit was the SparkFun inventor kit car. In order to create a program that can be used as an app, we used App Inventor from MIT. This website allowed us to create our apps using block code, a simpler way of coding. We needed to create a series of buttons that controls the car movement and speed. After some trouble shooting, we were able to get our app created and functioning with controls for forwards, backwards, left, right, and speed. The car would stop if an object was sensed in front of it. 
 
@@ -306,9 +306,35 @@ Finally, we tested our code and showed it to our instructor.
 
 # Results
 
+For Part 2 of the lab there needed to be an app designed to control the robot. The app would act like a remote control, so there was a button for each direction: left, right, forward, and backward. The app also included a slider to control speed and an additional button for stopping the car. Before the remote controls can be used, the user needed to initialize connection from the robot to the phone, hence the initialize set up button. It can be seen in image 2, in order to get the app to properly work with the code for our robot that it needed a letter input for direction and a speed value. To complete this the blocks required joining inputs of a letter and gathering the speed from the thumb position on the slider. The following images show what the app displayed on a mobile screen and the blocks used to design the app.
+
+<img width="346" height="591" alt="image" src="https://github.com/user-attachments/assets/01249223-e066-4d64-985a-088fbc306d16" />
+
+*Image 1: Display screen for app created in Part 2: Develop the App.*
+
+![image](https://github.com/user-attachments/assets/51277af6-f58d-4c05-83b7-1b44f4ada82b)
+
+*Image 2: Blocks used to create app for Part 2: Develop the App.*
+
+
+For Part 3 of the lab there was a similar goal of developing an app to control the robot car. Differently for Part 2, this app needed to connect via Bluetooth. An HC-05 was integrated into the circuit to allow the Bluetooth connection. This app had a the same functions as the app from Part 2. The only difference being the app had to search for the HC-05 when initializing setup. The functions of the buttons and slider worked just as in Part 2. However, due to limited time, the app was not able to work with complete functionality. The following images show what the app displayed on a mobile screen and the blocks used to design the app. 
+
+![image](https://github.com/user-attachments/assets/fc3cf82c-6a5b-40e0-b870-2f7bd4afeca5)
+
+*Image 3: Display screen for app created in Part 3: Wireless Remote.*
+
+![image](https://github.com/user-attachments/assets/a8d746dd-de02-4513-81b1-82dc03c2a5e3)
+
+*Image 4: Blocks used to create app for Part 3: Wireless Remote.*
 
 # Discussion
+
 Discussion Question 1: what is the minimum speed that will move the complete car?
+The minimum speed the car would move was 114. 
+
+Unlike previous labs where we found the minimum speed to move the motor, 23, to move the assembled car, it required a speed of 114. Knowing this, the minimum value that the slider could go to was 114 and the max staying 255. 
+
+From this lab we learned how to initialize variables in MIT App Inventor. We also learned how to how to set up commands to act when a certain button is being pressed. This knowledge can be transferred to future projects that might require a display screen with user interaction. From Part 3 we also learned how to integrate a Bluetooth function into the robot and make it communicate with our app. We also learned between Parts 2 and 3 that there is a different process in initializing the set up when it comes to wired versus wireless. Lastly, we learned towards the end of the lab how to Save As on MIT App Inventor, which can save time when there only needs to be a few minor changes to an original file, but wanting separate files. Originally our group could not find the Save As function, so time was wasted recreating the original file.
 
 # Conclusion
 This lab showed us how to integrate code and a working circuit to make a functioning product. We were introduce to block code and app development. It is important to learn about user interfaces and what buttons a user might need when developing an app. 
