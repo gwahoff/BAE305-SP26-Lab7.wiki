@@ -291,7 +291,7 @@ Once it was verified that the code worked accordingly, we then attached the batt
 
 ## Part 2 - Develop the App
 
-For this part of the lab, we used the App Inventor website created by MIT to develop our app and its functions. In the designer environment, we added () buttons to control the speed and the direction of the robot. This allows the user to treat the robot like a remote control car controling it at various speeds. 
+For this part of the lab, we used the App Inventor website created by MIT to develop our app and its functions. In the designer environment, we added 6 buttons to control the direction of the robot, and a sliderto control the speed. This allows the user to treat the robot like a remote control car controling it at various speeds. 
 
 Once our buttons were created, we added in serial conncetion and a clock component. These allowed for there to be a connection between the phone, arduino, and the program. Finally, we created block code corresponding to Figure 1. in the lab document and used an android phone connected via the Arduino cable to test if our app worked correctly. 
 
